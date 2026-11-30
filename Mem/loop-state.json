@@ -1,7 +1,7 @@
 {
-  "iteration": 168,
-  "last_run_utc": "2026-11-29T13:57:53+00:00",
-  "as_of_date": "2026-11-29",
+  "iteration": 169,
+  "last_run_utc": "2026-11-30T16:35:54+00:00",
+  "as_of_date": "2026-11-30",
   "prediction_count": 23,
   "status_counts": {
     "in_window": 18,
@@ -20,11 +20,6 @@
     "low_confidence_needs_better_source": []
   },
   "history": [
-    {
-      "iteration": 119,
-      "at": "2026-10-11T11:14:34+00:00",
-      "count": 23
-    },
     {
       "iteration": 120,
       "at": "2026-10-12T12:47:04+00:00",
@@ -268,6 +263,11 @@
     {
       "iteration": 168,
       "at": "2026-11-29T13:57:53+00:00",
+      "count": 23
+    },
+    {
+      "iteration": 169,
+      "at": "2026-11-30T16:35:54+00:00",
       "count": 23
     }
   ]
