@@ -1,7 +1,7 @@
 {
-  "iteration": 198,
-  "last_run_utc": "2026-12-30T12:34:28+00:00",
-  "as_of_date": "2026-12-30",
+  "iteration": 199,
+  "last_run_utc": "2026-12-31T12:53:24+00:00",
+  "as_of_date": "2026-12-31",
   "prediction_count": 23,
   "status_counts": {
     "in_window": 18,
@@ -10,7 +10,10 @@
     "partially": 1
   },
   "agenda": {
-    "resolve_now": [],
+    "resolve_now": [
+      "powerful_ai_as_early_2026",
+      "one_person_billion_dollar_company_2026"
+    ],
     "deadline_within_180d": [
       "ai_replace_engineers_6to12_months",
       "one_person_billion_dollar_company_2026",
@@ -20,11 +23,6 @@
     "low_confidence_needs_better_source": []
   },
   "history": [
-    {
-      "iteration": 149,
-      "at": "2026-11-10T13:15:23+00:00",
-      "count": 23
-    },
     {
       "iteration": 150,
       "at": "2026-11-11T12:27:04+00:00",
@@ -268,6 +266,11 @@
     {
       "iteration": 198,
       "at": "2026-12-30T12:34:28+00:00",
+      "count": 23
+    },
+    {
+      "iteration": 199,
+      "at": "2026-12-31T12:53:24+00:00",
       "count": 23
     }
   ]
